@@ -10,7 +10,7 @@ Icons, Schaltflächen
 ### Geräte
 Schneidebrett, Friteuse
 ### Gerichte
-Nudeln, Burger, Burger, Suppe
+Nudeln, Burger, Suppe
 ### Vorgänge
 Backen, Braten, Kombinieren, Schälen
 ### Extra
