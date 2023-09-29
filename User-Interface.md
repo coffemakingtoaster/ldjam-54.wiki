@@ -2,8 +2,8 @@
 
 # Art Style
 ## Assets
+Icons, Schaltflächen
 
-(Icons, Schaltflächen)
 Geräte:
 Schneidebrett, Friteuse
 
@@ -14,6 +14,15 @@ Vorgänge
 Backen, Braten, Kombinieren, Schälen
 
 # Menus and Screens
+## Hauptmenü
+Start, Settings, Exit
+## Settings
+Resolution, Sound, Accessibility?
+## Gameplay
+Settings, Kaufmenü
+## Winning/Losing
+Restart, Exit
+
 
 # Navigation
 Maus only?
