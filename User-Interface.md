@@ -5,6 +5,8 @@
 
 # Art Style
 Industrial, but cute?
+Anno-like
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.pinterest.com%2Fpin%2F14003448818765895%2F&psig=AOvVaw2ZbAe8yw1VdCprX0TYv8Er&ust=1696114460780000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCMCb-PD00IEDFQAAAAAdAAAAABAR)
 ## Assets
 Icons, Schaltflächen
 ### Geräte
@@ -14,7 +16,7 @@ Nudeln, Burger, Suppe
 ### Vorgänge
 Backen, Braten, Kombinieren, Schälen
 ### Extra
-Icons (Tastaturbelegung)
+Icons (Tastaturbelegung), Kochbuch (Rezepte)
 
 
 # Menus and Screens
