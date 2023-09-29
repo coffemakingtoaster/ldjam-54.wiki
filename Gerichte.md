@@ -5,7 +5,7 @@
 - Kochen
 
 ### Zutaten
-- Tomaten
+- Kartoffeln
 - Zwiebeln
 
 ## Nudeln:
@@ -18,7 +18,6 @@
 - Nudeln
 - Tomaten
 - Zwiebeln
-- Knoblauch
 
 ## Burger:
 
