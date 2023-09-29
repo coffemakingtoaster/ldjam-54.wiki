@@ -2,6 +2,7 @@
 
 # Art Style
 ## Assets
+
 (Icons, Schaltflächen)
 Geräte:
 Schneidebrett, Friteuse
