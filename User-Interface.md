@@ -6,7 +6,8 @@
 # Art Style
 Industrial, but cute?
 Anno-like
-![](https://images.cgames.de/images/gamestar/287/anno-history-collection-1701_6104642.jpg)
+![](https://www.spielerheim.de/index.php?attachment/38374-trade-jpg/)
+[DevBlog UI](https://www.spielerheim.de/forum/index.php?thread/15029-devblog-user-interface/)
 ## Assets
 Icons, Schaltflächen
 ### Geräte
