@@ -1,17 +1,24 @@
 # Game Mechanics
+* Schaltflächen zum "Kauf" von Geräten
+* Platzieren von Elementen (Permission)
+* Verkaufen/Umsetzen von Elementen
 
 # Art Style
 ## Assets
 Icons, Schaltflächen
 
-Geräte:
+### Geräte
 Schneidebrett, Friteuse
 
-Gerichte:
+### Gerichte
 Nudeln, Burger, Burger, Suppe
 
-Vorgänge
+### Vorgänge
 Backen, Braten, Kombinieren, Schälen
+
+### Extra
+Icons (Tastaturbelegung)
+
 
 # Menus and Screens
 ## Hauptmenü
