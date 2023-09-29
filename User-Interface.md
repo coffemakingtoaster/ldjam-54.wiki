@@ -6,16 +6,12 @@
 # Art Style
 ## Assets
 Icons, Schaltflächen
-
 ### Geräte
 Schneidebrett, Friteuse
-
 ### Gerichte
 Nudeln, Burger, Burger, Suppe
-
 ### Vorgänge
 Backen, Braten, Kombinieren, Schälen
-
 ### Extra
 Icons (Tastaturbelegung)
 
