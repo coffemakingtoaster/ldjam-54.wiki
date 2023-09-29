@@ -1,7 +1,7 @@
 # Game Mechanics
-* Schaltflächen zum "Kauf" von Geräten
-* Platzieren von Elementen (Permission)
-* Verkaufen/Umsetzen von Elementen
+* Schaltflächen zum "Kauf" von Geräten (Budget)
+* Platzieren von Elementen (Permission mit Outline grün/rot?)
+* Verkaufen/Umsetzen von Elementen (Modify)
 
 # Art Style
 Industrial, but cute?
