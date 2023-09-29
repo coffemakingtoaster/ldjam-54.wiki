@@ -4,6 +4,7 @@
 * Verkaufen/Umsetzen von Elementen
 
 # Art Style
+Industrial, but cute?
 ## Assets
 Icons, Schaltflächen
 ### Geräte
