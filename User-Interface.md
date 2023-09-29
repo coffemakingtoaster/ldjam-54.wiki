@@ -3,6 +3,9 @@
 * Platzieren von Elementen (Permission mit Outline grün/rot?)
 * Verkaufen/Umsetzen von Elementen (Modify)
 
+# Colours
+![image](https://github.com/coffemakingtoaster/ldjam-54/assets/95048178/8b510eb7-a77f-4659-991a-6da0dcdda0df)
+
 # Art Style
 Industrial, but cute?
 Anno-like
