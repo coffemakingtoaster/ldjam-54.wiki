@@ -1,18 +1,46 @@
-Suppe:
+## Suppe:
+
+### Schritte:
 - Schneidebrett
 - Kochen
 
-Nudeln:
+### Zutaten
+- Tomaten
+- Zwiebeln
+
+## Nudeln:
+
+### Schritte:
 - Kochen
 - Schneidebrett
 
-Burger:
+### Zutaten
+- Nudeln
+- Tomaten
+- Zwiebeln
+- Knoblauch
+
+## Burger:
+
+### Schritte:
 - Backen
 - Braten
 - Schneidebrett
 - Zusammensetzen
 
-Pommes:
+### Zutaten:
+- Tomaten
+- Salat
+- Teig
+- Fleisch
+- Sauce
+
+## Pommes:
+
+### Schritte:
 - Schälen?
 - Schneidebrett
 - Fritöse
+
+### Zutaten:
+- Kartoffeln
