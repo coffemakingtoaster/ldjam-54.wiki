@@ -3,7 +3,12 @@
 ## Gerichte 
 
 ### Burger 
-* Tomate 
+* Tomate *CHECK*
 * Salat
 * Brötchen 
-* 
+* Käse 
+
+### Spagettini
+* Nudeln
+* Tomaten 
+* Zwiebeln 
