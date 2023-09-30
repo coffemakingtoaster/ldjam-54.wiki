@@ -9,6 +9,7 @@
 - Kühlschrank 
 - Karton (Lebensmittel)
 - Teller 
+- Fleischwolf
 - Backofen 
 - Küchentheke 
 - Spülmaschine 
