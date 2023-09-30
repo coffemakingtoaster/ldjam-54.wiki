@@ -1,23 +1,29 @@
+
+### Küchenzubehör
+- Schneidebrett
+- Pfanne
+- Topf 
+- Messer 
+- Schäler
+- Fritöse
+
+### Fortbewegungsmittel
+- Zug 
+- Wagons 
+- Gleisen
+
 ## Suppe:
 
-### Schritte:
-- Schneidebrett
-- Kochen
-
 ### Zutaten
-- Kartoffeln
-- Zwiebeln
+- Kartoffeln *CHECK*
+- Zwiebeln   *CHECK*
 
 ## Nudeln:
 
-### Schritte:
-- Kochen
-- Schneidebrett
-
 ### Zutaten
 - Nudeln
-- Tomaten
-- Zwiebeln
+- Tomaten *CHECK*
+- Zwiebeln *CHECK*
 
 ## Burger:
 
@@ -28,7 +34,7 @@
 - Zusammensetzen
 
 ### Zutaten:
-- Tomaten
+- Tomaten *CHECK*
 - Salat
 - Teig
 - Fleisch
@@ -36,10 +42,6 @@
 
 ## Pommes:
 
-### Schritte:
-- Schälen?
-- Schneidebrett
-- Fritöse
 
 ### Zutaten:
-- Kartoffeln
+- Kartoffeln *CHECK*
