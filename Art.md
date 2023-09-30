@@ -6,6 +6,16 @@
 - Messer 
 - Schäler
 - Fritöse
+- Herd 
+- Kühlschrank 
+- Karton (Lebensmittel)
+- Teller 
+- Backofen 
+- Küchentheke 
+- Spülmaschine 
+- Rührlöffel 
+- Schöpfkelle 
+
 
 ### Fortbewegungsmittel
 - Zug 
