@@ -7,8 +7,11 @@
 * Salat
 * Brötchen 
 * Käse 
+* Fleisch 
 
 ### Spagettini
 * Nudeln
-* Tomaten 
-* Zwiebeln 
+* Tomaten *CHECK*
+* Zwiebeln *CHECK*
+
+### 
