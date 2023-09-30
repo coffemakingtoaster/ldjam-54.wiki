@@ -1,7 +1,7 @@
 
 ### Küchenzubehör
 - Schneidebrett
-- Pfanne
+- Pfanne *CHECK*
 - Topf *CHECK*
 - Messer 
 - Fritteuse
