@@ -45,7 +45,7 @@
 
 ### Zutaten:
 - Tomaten *CHECK*
-- Salat
+- Salat *CHECK*
 - Teig
 - Fleisch
 - Sauce
