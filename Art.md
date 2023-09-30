@@ -1,17 +1,45 @@
-# Models 
+## Suppe:
 
-## Gerichte 
+### Schritte:
+- Schneidebrett
+- Kochen
 
-### Burger 
-* Tomate *CHECK*
-* Salat
-* Brötchen 
-* Käse 
-* Fleisch 
+### Zutaten
+- Kartoffeln
+- Zwiebeln
 
-### Spagettini
-* Nudeln
-* Tomaten *CHECK*
-* Zwiebeln *CHECK*
+## Nudeln:
 
-### 
+### Schritte:
+- Kochen
+- Schneidebrett
+
+### Zutaten
+- Nudeln
+- Tomaten
+- Zwiebeln
+
+## Burger:
+
+### Schritte:
+- Backen
+- Braten
+- Schneidebrett
+- Zusammensetzen
+
+### Zutaten:
+- Tomaten
+- Salat
+- Teig
+- Fleisch
+- Sauce
+
+## Pommes:
+
+### Schritte:
+- Schälen?
+- Schneidebrett
+- Fritöse
+
+### Zutaten:
+- Kartoffeln
