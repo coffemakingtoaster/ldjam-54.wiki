@@ -4,7 +4,6 @@
 - Pfanne
 - Topf *CHECK*
 - Messer 
-- Schäler
 - Fritöse
 - Herd 
 - Kühlschrank 
