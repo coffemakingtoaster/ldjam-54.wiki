@@ -47,6 +47,7 @@
 - Tomaten *CHECK*
 - Salat *CHECK*
 - Teig
+- Brötchen *CHECK*
 - Fleisch
 - Sauce
 
