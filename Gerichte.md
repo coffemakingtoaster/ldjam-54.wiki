@@ -37,7 +37,6 @@
 ## Pommes:
 
 ### Schritte:
-- Schälen
 - Schneidebrett
 - Fritöse
 
