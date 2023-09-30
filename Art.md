@@ -2,7 +2,7 @@
 ### Küchenzubehör
 - Schneidebrett
 - Pfanne
-- Topf 
+- Topf *CHECK*
 - Messer 
 - Schäler
 - Fritöse
