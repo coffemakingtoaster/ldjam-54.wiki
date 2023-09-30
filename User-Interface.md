@@ -1,3 +1,6 @@
+# Figma Board 
+https://www.figma.com/file/h4OfjfCVGXemsvs1Y8DpTo/Rats?type=whiteboard&node-id=0-1&t=NN4ImbxE8c3ecA2Q-0
+
 # Game Mechanics
 * Schaltflächen zum "Kauf" von Geräten (Budget)
 * Platzieren von Elementen (Permission mit Outline grün/rot?)
