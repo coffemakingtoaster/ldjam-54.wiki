@@ -10,7 +10,7 @@
 - Karton (Lebensmittel)
 - Teller 
 - Fleischwolf
-- Backofen 
+- Backofen *CHECK*
 - Küchentheke 
 - Spülmaschine 
 - Rührlöffel 
