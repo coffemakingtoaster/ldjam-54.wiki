@@ -8,13 +8,19 @@
 - Herd *CHECK*
 - Kühlschrank 
 - Karton (Lebensmittel)
-- Teller 
+- Teller *CHECK*
 - Fleischwolf *CHECK*
 - Backofen *CHECK*
 - Küchentheke 
 - Spülmaschine 
 - Rührlöffel 
-- Schöpfkelle 
+- Schöpfkelle #
+-Suppenschüssel *CHECK*
+- Stuhl *CHECK*
+- Schrank *CHECK*
+- Post-it *CHECK*
+- Salz Pfeffer *CHECK*
+- Auflaufform *CHECK*
 
 
 ### Fortbewegungsmittel
