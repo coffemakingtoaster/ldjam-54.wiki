@@ -14,8 +14,8 @@
 - Küchentheke 
 - Spülmaschine 
 - Rührlöffel 
-- Schöpfkelle #
--Suppenschüssel *CHECK*
+- Schöpfkelle 
+- Suppenschüssel *CHECK*
 - Stuhl *CHECK*
 - Schrank *CHECK*
 - Post-it *CHECK*
