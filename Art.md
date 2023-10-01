@@ -18,8 +18,8 @@
 
 
 ### Fortbewegungsmittel
-- Zug LENA
-- Wagons 
+- Zug *CHECK*
+- Wagons *CHECK*
 - Gleisen *CHECK*
 
 ## Suppe:
@@ -46,7 +46,7 @@
 ### Zutaten:
 - Tomaten *CHECK*
 - Salat *CHECK*
-- Teig 
+- Teig *CHECK*
 - Brötchen *CHECK*
 - Fleisch *CHECK*
 - Sauce
