@@ -48,7 +48,9 @@
 - Salat *CHECK*
 - Teig *CHECK*
 - Brötchen *CHECK*
-- Fleisch *CHECK*
+- Fleisch(STeak) *CHECK*
+- Rohes Patty *CHECK*
+- Gebratenes Patty *CHECK*
 - Sauce
 
 ## Pommes:
