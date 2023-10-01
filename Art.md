@@ -18,7 +18,7 @@
 
 
 ### Fortbewegungsmittel
-- Zug 
+- Zug LENA
 - Wagons 
 - Gleisen
 
@@ -46,7 +46,7 @@
 ### Zutaten:
 - Tomaten *CHECK*
 - Salat *CHECK*
-- Teig
+- Teig 
 - Brötchen *CHECK*
 - Fleisch
 - Sauce
