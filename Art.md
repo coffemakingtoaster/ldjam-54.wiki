@@ -9,7 +9,7 @@
 - Kühlschrank 
 - Karton (Lebensmittel)
 - Teller 
-- Fleischwolf
+- Fleischwolf *CHECK*
 - Backofen *CHECK*
 - Küchentheke 
 - Spülmaschine 
@@ -20,7 +20,7 @@
 ### Fortbewegungsmittel
 - Zug LENA
 - Wagons 
-- Gleisen
+- Gleisen *CHECK*
 
 ## Suppe:
 
