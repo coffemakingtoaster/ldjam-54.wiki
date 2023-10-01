@@ -5,7 +5,7 @@
 - Topf *CHECK*
 - Messer 
 - Fritteuse
-- Herd 
+- Herd *CHECK*
 - Kühlschrank 
 - Karton (Lebensmittel)
 - Teller 
