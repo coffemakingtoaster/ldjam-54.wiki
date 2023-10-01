@@ -12,7 +12,7 @@
 - Fleischwolf *CHECK*
 - Backofen *CHECK*
 - Küchentheke 
-- Spülmaschine 
+- Spüle 
 - Rührlöffel 
 - Schöpfkelle 
 - Suppenschüssel *CHECK*
