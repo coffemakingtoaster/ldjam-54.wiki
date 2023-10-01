@@ -4,7 +4,7 @@
 - Pfanne *CHECK*
 - Topf *CHECK*
 - Messer 
-- Fritteuse
+- Fritteuse *CHECK*
 - Herd *CHECK*
 - Kühlschrank 
 - Karton (Lebensmittel)
