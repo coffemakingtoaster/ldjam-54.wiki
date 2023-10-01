@@ -48,7 +48,7 @@
 - Salat *CHECK*
 - Teig 
 - Brötchen *CHECK*
-- Fleisch
+- Fleisch *CHECK*
 - Sauce
 
 ## Pommes:
