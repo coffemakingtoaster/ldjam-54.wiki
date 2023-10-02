@@ -11,7 +11,7 @@
 - Teller *CHECK*
 - Fleischwolf *CHECK*
 - Backofen *CHECK*
-- Küchentheke 
+- Küchentheke eine fertig *CHECK*
 - Spüle 
 - Rührlöffel 
 - Schöpfkelle 
