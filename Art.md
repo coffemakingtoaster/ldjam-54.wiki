@@ -21,6 +21,9 @@
 - Post-it *CHECK*
 - Salz Pfeffer *CHECK*
 - Auflaufform *CHECK*
+- Buchrregal
+- Küchenschrank
+- leere Box
 
 
 ### Fortbewegungsmittel
