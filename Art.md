@@ -6,13 +6,13 @@
 - Messer 
 - Fritteuse *CHECK*
 - Herd *CHECK*
-- Kühlschrank 
-- Karton (Lebensmittel)
+- Kühlschrank *CHECK*
+- Karton (Lebensmittel) *CHECK*
 - Teller *CHECK*
 - Fleischwolf *CHECK*
 - Backofen *CHECK*
 - Küchentheke eine fertig *CHECK*
-- Spüle 
+- Spüle *CHECK*
 - Rührlöffel 
 - Schöpfkelle 
 - Suppenschüssel *CHECK*
